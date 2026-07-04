@@ -1,0 +1,25 @@
+{
+  "keys": {
+    "ALRY-HYPR-CLUD-2026": {
+      "school": "HyperCloud Technologies",
+      "contact": "03139986357",
+      "city": "Pakistan",
+      "expiry": "2099-12-31",
+      "plan": "lifetime"
+    },
+    "ALRY-ABCD-1234-EFGH": {
+      "school": "Al-Noor Model School",
+      "contact": "03001234567",
+      "city": "Lahore",
+      "expiry": "2026-12-31",
+      "plan": "annual"
+    },
+    "ALRY-XYZ1-2345-WXYZ": {
+      "school": "Dar-ul-Uloom High School",
+      "contact": "03009876543",
+      "city": "Karachi",
+      "expiry": "2027-06-30",
+      "plan": "annual"
+    }
+  }
+}
